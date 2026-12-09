@@ -1,20 +1,20 @@
 {
-  "name": "graphql_core_promise",
-  "package": "graphql-core-promise",
-  "version": "1.0.0",
-  "title": "مكتبة graphql_core_promise — مكتبة graphql_core_promise للغة APL للغة APL",
-  "description": "مكتبة graphql_core_promise للغة APL. كلمات عربية للغة APL تلف حزمة graphql_core_promise.",
-  "entry": "graphql_core_promise_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "graphql-core-promise"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "graphql_core_promise"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-graphql_core_promise"
+ "name": "graphql_core_promise",
+ "package": "graphql-core-promise",
+ "version": "1.0.0",
+ "title": "مكتبة graphql_core_promise للغة APL",
+ "description": "مكتبة graphql_core_promise للغة APL. كلمات عربية للغة APL تلف حزمة graphql_core_promise.",
+ "entry": "graphql_core_promise_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "graphql-core-promise"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "graphql_core_promise"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-graphql_core_promise"
 }
